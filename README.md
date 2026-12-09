@@ -36,3 +36,4 @@ Sistem inti perbankan/keuangan yang mengelola data rekening nasabah, saldo, muta
 Merupakan sistem inti pencatatan finansial yang mengelola data rekening nasabah, pembentukan fasilitas pinjaman, pencairan dana (disbursement), jadwal angsuran, perhitungan bunga/denda, hingga pembukuan transaksi (ledger).<br><br>
 
 Setelah itu berikut adalah flow chart dari arsitektur design untuk no 1
+<img width="572" height="1292" alt="Diagram Tanpa Judul drawio (1)" src="https://github.com/user-attachments/assets/573729ef-e222-4323-83a1-3ad4cdcccac1" />

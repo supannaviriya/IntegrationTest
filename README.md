@@ -5,11 +5,11 @@ No 1
 Pertama saya akan menjelaskan mengenai beberapa komponen yang ada di gambar diagram
 
 <img width="1218" height="718" alt="image" src="https://github.com/user-attachments/assets/f3159caa-5672-416e-88ab-9d1b0a187fad" />
-A. Nama Komponen Spring Boot
-# Penjelasan: Framework populer berbasis Java untuk membangun layanan backend, REST API, dan microservices secara cepat dan terstruktur.
+A. Nama Komponen Spring Boot<br>
+Penjelasan: Framework populer berbasis Java untuk membangun layanan backend, REST API, dan microservices secara cepat dan terstruktur.
 
-B. Nama Komponen Service Worker
-# Penjelasan: Komponen/mekanisme yang berjalan di latar belakang (background process) untuk menangani tugas asinkron, caching, sinkronisasi data, atau notifikasi tanpa menghambat antarmuka utama.
+B. Nama Komponen Service Worker<br>
+Penjelasan: Komponen/mekanisme yang berjalan di latar belakang (background process) untuk menangani tugas asinkron, caching, sinkronisasi data, atau notifikasi tanpa menghambat antarmuka utama.
 
 C. Nama Komponen Service-Oriented Architecture
 # Penjelasan: Pendekatan arsitektur perangkat lunak yang membagi fungsi bisnis menjadi layanan-layanan (services) yang dapat digunakan kembali dan saling berkomunikasi lewat jaringan.

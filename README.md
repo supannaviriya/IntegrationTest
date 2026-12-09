@@ -1,7 +1,7 @@
 # IntegrationTest
 Disini adalah jawaban dari test integrasi
 
-No 1
+# No 1<br>
 Pertama saya akan menjelaskan mengenai beberapa komponen yang ada di gambar diagram
 
 <img width="1218" height="718" alt="image" src="https://github.com/user-attachments/assets/f3159caa-5672-416e-88ab-9d1b0a187fad" />
@@ -36,4 +36,7 @@ Sistem inti perbankan/keuangan yang mengelola data rekening nasabah, saldo, muta
 Merupakan sistem inti pencatatan finansial yang mengelola data rekening nasabah, pembentukan fasilitas pinjaman, pencairan dana (disbursement), jadwal angsuran, perhitungan bunga/denda, hingga pembukuan transaksi (ledger).<br><br>
 
 Setelah itu berikut adalah flow chart dari arsitektur design untuk no 1
-<img width="572" height="1292" alt="Diagram Tanpa Judul drawio (1)" src="https://github.com/user-attachments/assets/573729ef-e222-4323-83a1-3ad4cdcccac1" />
+<img width="572" height="1292" alt="Diagram Tanpa Judul drawio (1)" src="https://github.com/user-attachments/assets/573729ef-e222-4323-83a1-3ad4cdcccac1" /><br><br>
+
+# No 2<br>
+Berikut adalah spesifikasi API terkait fungsi pinjaman online:

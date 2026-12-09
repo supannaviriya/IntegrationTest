@@ -40,3 +40,11 @@ Setelah itu berikut adalah flow chart dari arsitektur design untuk no 1
 
 # No 2<br>
 Berikut adalah spesifikasi API terkait fungsi pinjaman online:
+| Atribut | Detail |
+| :--- | :--- |
+| **Endpoint** | `POST /v1/loans/repayments` |
+| **Tujuan** | Mencatat pembayaran cicilan pinjaman nasabah |
+| **Auth & Header** | `Authorization: Bearer <JWT>`, `Idempotency-Key: <UUID>` |
+| **Request Body** | `loanAccountNumber` (string, wajib), `amount` (number, wajib, > 0), `paymentMethod` (`VA_TRANSFER`, `EWALLET`, `DEBIT_AUTODEBIT`) |
+| **Response Sukses (`200`)** | `paymentId`, `loanAccountNumber`, `remainingPrincipal`, `remainingInstallments`, `status` (`PAID` / `PARTIAL`), `paidAt` |
+| **Response Gagal (`400`/`404`/`422`)** | `errorCode`, `message`, `traceId` (mis. `LOAN_NOT_FOUND`, `AMOUNT_EXCEEDS_OUTSTANDING`) |
